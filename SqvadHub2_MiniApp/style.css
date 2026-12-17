@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10151e;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #20baff;
+}
+
+.status {
+    color: #36d99a;
+    font-size: 12px;
+}
+
+h1 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #8995a8;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu button {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding: 18px;
+    background: #1b2533;
+    border: 1px solid #29394c;
+    border-radius: 15px;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+}
+
+.menu button span {
+    font-size: 25px;
+}
+
+.menu button div {
+    flex: 1;
+}
+
+.menu button strong {
+    display: block;
+    font-size: 15px;
+}
+
+.menu button small {
+    display: block;
+    color: #8995a8;
+    margin-top: 5px;
+}
+
+.menu button b {
+    color: #20baff;
+    font-size: 25px;
+}
+
+.mascot {
+    margin-top: 35px;
+    padding: 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #123b59, #17253b);
+    border: 1px solid #205477;
+    border-radius: 18px;
+}
+
+.robot {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.mascot p {
+    color: #a7b9ca;
+    margin-top: 7px;
+    font-size: 13px;
+}
+
+.hidden {
+    display: none;
+}
+
+.back {
+    border: none;
+    background: none;
+    color: #20baff;
+    font-size: 16px;
+    margin-bottom: 25px;
+    cursor: pointer;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.stat {
+    background: #1b2533;
+    border: 1px solid #29394c;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.stat span {
+    display: block;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 22px;
+    color: #20baff;
+}
+
+.stat small {
+    display: block;
+    color: #8995a8;
+    margin-top: 7px;
+}
+
+.notice {
+    color: #e5b95c;
+    font-size: 12px;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+.refresh {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    background: #087eb5;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+footer {
+    color: #647286;
+    text-align: center;
+    font-size: 11px;
+    margin-top: 45px;
+}

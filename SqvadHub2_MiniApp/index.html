@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Squad Hub 2.0</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SQUAD HUB <span>2.0</span></div>
+        <div class="status">● ONLINE</div>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h1>Приветствуем!</h1>
+            <p class="subtitle">
+                Твой игровой и системный центр.
+            </p>
+
+            <div class="menu">
+
+                <button onclick="openPage('monitor')">
+                    <span>🖥️</span>
+                    <div>
+                        <strong>System Monitor</strong>
+                        <small>Мониторинг устройства</small>
+                    </div>
+                    <b>›</b>
+                </button>
+
+                <button onclick="openPage('games')">
+                    <span>🎮</span>
+                    <div>
+                        <strong>Игры</strong>
+                        <small>Играй с друзьями</small>
+                    </div>
+                    <b>›</b>
+                </button>
+
+                <button onclick="openPage('settings')">
+                    <span>⚙️</span>
+                    <div>
+                        <strong>Настройки</strong>
+                        <small>Настройка приложения</small>
+                    </div>
+                    <b>›</b>
+                </button>
+
+            </div>
+
+            <div class="mascot">
+                <div class="robot">🤖</div>
+                <h2>Сквадди</h2>
+                <p>Твой помощник в Squad Hub!</p>
+            </div>
+        </section>
+
+
+        <section id="monitor" class="hidden">
+            <button class="back" onclick="openPage('home')">
+                ← Назад
+            </button>
+
+            <h1>System Monitor</h1>
+            <p class="subtitle">Показатели устройства</p>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <span>🔋</span>
+                    <strong id="battery">—</strong>
+                    <small>Батарея</small>
+                </div>
+
+                <div class="stat">
+                    <span>⚙️</span>
+                    <strong id="cpu">—</strong>
+                    <small>Загрузка CPU</small>
+                </div>
+
+                <div class="stat">
+                    <span>🧠</span>
+                    <strong id="ram">—</strong>
+                    <small>Использование RAM</small>
+                </div>
+
+                <div class="stat">
+                    <span>🌡️</span>
+                    <strong id="temperature">—</strong>
+                    <small>Температура CPU</small>
+                </div>
+
+            </div>
+
+            <p class="notice">
+                Демонстрационные данные.
+                Реальное подключение ещё не настроено.
+            </p>
+
+            <button class="refresh" onclick="refreshMonitor()">
+                Обновить
+            </button>
+        </section>
+
+
+        <section id="games" class="hidden">
+            <button class="back" onclick="openPage('home')">
+                ← Назад
+            </button>
+
+            <h1>Игры</h1>
+
+            <div class="menu">
+                <button onclick="showComingSoon()">
+                    ♟️ Шахматы
+                </button>
+
+                <button onclick="showComingSoon()">
+                    ⚫ Шашки
+                </button>
+
+                <button onclick="showComingSoon()">
+                    🎭 Мафия
+                </button>
+
+                <button onclick="showComingSoon()">
+                    🎡 Поле чудес
+                </button>
+            </div>
+        </section>
+
+
+        <section id="settings" class="hidden">
+            <button class="back" onclick="openPage('home')">
+                ← Назад
+            </button>
+
+            <h1>Настройки</h1>
+<p class="subtitle">
+                Настройки Squad Hub 2.0 появятся здесь.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        SQUAD HUB 2.0 · 2026
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
